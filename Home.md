@@ -1,2 +1,2 @@
 Welcome to the Android-Test-Github wiki!
-Open Play Store (play.google.com)
+Open Play Store play.google.com
