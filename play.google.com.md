@@ -1,1 +1,1 @@
-To Open Play Store Need To Go play.google.com
+To Open Play Store Need To Go Play Store App
